@@ -489,3 +489,18 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-11-21 | E-commerce sellers | A | Shopify "app at risk" delisting watch for merchants | Killed | K5 | [brief](briefs/2026-11-21.md) |
 | 2026-11-21 | Legal and accounting admin | A | Returning: TaxDome active-account audit (own report coming; no API) | Killed | K5 | [brief](briefs/2026-11-21.md) |
 | 2026-11-21 | Finance ops | A | UK buyer VAT-status checker for overseas service sellers (Apr 2027) | Killed | K2 | [brief](briefs/2026-11-21.md) |
+| 2026-11-25 | Productivity | B | Returning: Microsoft To Do tenant migrator (Graph read API continues past Jun 2027; Apps4.Pro mailbox-only; export undated) | Watchlist | 63/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | E-commerce and marketplace sellers | B | AI-built site (Lovable/v0/Bolt) to native Shopify theme converter (WPConvert model) | Watchlist | 61/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Security and IT for SMBs and MSPs | B | Returning merge: MSP Microsoft 2027 cutover audit (adds RSS, Advanced Hunting APIs, tempauth URLs, Dataverse for Teams inventory) | Watchlist | 59/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | E-commerce and marketplace sellers | B | KDP low-content interiors for DE/FR/ES/IT stores (Low Content AI model) | Watchlist | 59/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | GCC and Arabic-first | B | Returning: ZATCA Wave 25 connector for Xero/QuickBooks (deadline 10 weeks out; launch timing tight) | Watchlist | 58/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | HR, recruiting and freelancing | A | NY personnel-file request desk (Labor Law §210-b, in force 8 Nov) | Watchlist | 56/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Developer tools and AI infrastructure | A | Returning: LS Licence Bridge (Kelviq imports activations; Stripe tool 2 Dec has no keys) | Watchlist | 56/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | E-commerce and marketplace sellers | B | Mail Order Rule delay-notice app for Shopify (FTC SHEIN $100m, 24 Nov) | Watchlist | 55/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Legal, accounting and professional services | A | Telegram/Signal/Messenger chat export to dated PDF (ThreadRecap model) | Watchlist | 55/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Marketing and advertising | A | Returning: Google Ads MCC drift monitor (4 Dec cliff too close; ongoing scan only) | Watchlist | 54/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Developer tools and AI infrastructure | A | Google Workspace agent-access audit and MCP readiness kit (REST agents limited from 1 Feb 2027) | Watchlist | 52/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Home services and construction | A | Jobber Core follow-up add-on (Zapier needs Connect; Core API access unknown) | Watchlist | 52/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Security and IT for SMBs and MSPs | B | Dataverse for Teams exit kit (no direct API; fold into MSP audit) | Dropped | 47/100 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Real estate and property management | A | Booking.com/Vrbo enquiry auto-responder (Enquiry Genie model) | Killed | K3 | [brief](briefs/2026-11-25.md) |
+| 2026-11-25 | Hospitality, restaurants and events | B | Licence-proof background music for UAE venues (licensing from 1 Dec) | Killed | K2 | [brief](briefs/2026-11-25.md) |

@@ -504,3 +504,18 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-11-25 | Security and IT for SMBs and MSPs | B | Dataverse for Teams exit kit (no direct API; fold into MSP audit) | Dropped | 47/100 | [brief](briefs/2026-11-25.md) |
 | 2026-11-25 | Real estate and property management | A | Booking.com/Vrbo enquiry auto-responder (Enquiry Genie model) | Killed | K3 | [brief](briefs/2026-11-25.md) |
 | 2026-11-25 | Hospitality, restaurants and events | B | Licence-proof background music for UAE venues (licensing from 1 Dec) | Killed | K2 | [brief](briefs/2026-11-25.md) |
+| 2026-11-27 | Marketing and advertising | B | Returning: Meta Ads auto-setting guard (settings revert after duplication; AI-edit liability terms 30 Oct; API v27 defaults; no alerting tool found) | Validate | 65/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Clinic and practice admin | A | HIPAA access-request desk, 15-day clock with no patient data (Privacy Rule final 16 Nov) | Watchlist | 62/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | HR, recruiting and freelancing | B | Returning: WhatsApp applicant screener (Hirevire MRR flat at $14,082) | Watchlist | 57/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Marketing and advertising | A | Returning: Google Ads MCC default-drift audit (Adalysis shipped the same alerts 7 Nov) | Dropped | 47/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | GCC and Arabic-first | A | Returning: UAE PINT-AE master-data preflight (Xero bundles e-invoicing; SMB go-live Jul 2027) | Dropped | 46/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Logistics, supply chain and manufacturing | A | Fuel-surcharge rate adjuster for flat-rate Shopify/Woo stores (USPS weekly fuel fee Jan 2027) | Dropped | 45/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Security and IT for SMBs and MSPs | B | Shadow-AI agent report for MSPs (Defender local agent discovery; needs MDE P2) | Dropped | 44/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Content creation and the creator economy | A | Patreon exit kit (patrons cannot be moved; free importers) | Dropped | 38/100 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Sales and revenue ops | A | HubSpot API allowance meter for AI agents (17 Nov) | Killed | K5 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Developer tools and AI infrastructure | A | MCP 2026-07-28 conformance checker (official suite free) | Killed | K5 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Data products and APIs | A | Apify Actor agent-readiness linter | Killed | K5 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | HR, recruiting and freelancing | A | DOL independent-contractor evidence file (final rule 19 Nov) | Killed | K2 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Logistics, supply chain and manufacturing | A | CBP foreign importer-of-record readiness checker (effective 5 Jan 2027) | Killed | K5 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | E-commerce and marketplace sellers | A | Shopify custom-app token bridge (expiring tokens, PCD level 2) | Killed | K5 | [brief](briefs/2026-11-27.md) |
+| 2026-11-27 | Legal, accounting and professional services | A | Returning: TaxDome per-client renewal estimator (own report still announced) | Killed | K5 | [brief](briefs/2026-11-27.md) |

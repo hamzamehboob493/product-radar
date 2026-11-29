@@ -519,3 +519,17 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-11-27 | Logistics, supply chain and manufacturing | A | CBP foreign importer-of-record readiness checker (effective 5 Jan 2027) | Killed | K5 | [brief](briefs/2026-11-27.md) |
 | 2026-11-27 | E-commerce and marketplace sellers | A | Shopify custom-app token bridge (expiring tokens, PCD level 2) | Killed | K5 | [brief](briefs/2026-11-27.md) |
 | 2026-11-27 | Legal, accounting and professional services | A | Returning: TaxDome per-client renewal estimator (own report still announced) | Killed | K5 | [brief](briefs/2026-11-27.md) |
+| 2026-11-29 | Compliance | B | Returning: GPC opt-out proof monitor (Hertz order: quarterly and on-change tests) | Watchlist | 63/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | E-commerce | B | Walmart item-level return-rate watch (Jan 2027 rule) | Watchlist | 61/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | E-commerce | A | Amazon Shop Direct connector for WooCommerce | Watchlist | 60/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | HR | B | Returning merge: hiring-tool register and notice log (EU EDPB 2027, CO, CA) | Watchlist | 59/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Marketing | B | Returning: self-serve AI-search visibility tracker (Profound trial removed) | Watchlist | 56/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Education | B | Swiss fide test prep (FreeTCF model) | Watchlist | 53/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Hospitality | B | UK/AU travel-advisor CRM (JourneyFuse model) | Watchlist | 50/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Real estate | A | Returning: California AB 2025 rental-photo disclosure kit (PropMedia free) | Dropped | 47/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Compliance | B | Access-request export completeness checker (Tinder fine) | Dropped | 46/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Beauty / fitness | A | NYC studio cancellation evidence log | Dropped | 43/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | SaaS growth | A | Hotjar data rescue archive | Dropped | 40/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Content / GCC | B | Arabic script-to-video agent (media-agent model) | Dropped | 37/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Data products | A | Apify small-hotel rate and review monitor | Dropped | 32/100 | [brief](briefs/2026-11-29.md) |
+| 2026-11-29 | Developer tools | A | Hosted prompt registry for OpenAI Prompt Objects (30 Nov) | Killed | K5 | [brief](briefs/2026-11-29.md) |

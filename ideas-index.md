@@ -533,3 +533,17 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-11-29 | Content / GCC | B | Arabic script-to-video agent (media-agent model) | Dropped | 37/100 | [brief](briefs/2026-11-29.md) |
 | 2026-11-29 | Data products | A | Apify small-hotel rate and review monitor | Dropped | 32/100 | [brief](briefs/2026-11-29.md) |
 | 2026-11-29 | Developer tools | A | Hosted prompt registry for OpenAI Prompt Objects (30 Nov) | Killed | K5 | [brief](briefs/2026-11-29.md) |
+| 2026-12-01 | Real estate and property management | A | New Jersey MDRR report pack (25+ units across properties; due 30 Jan 2027) | Validate | 65/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Security and IT for SMBs and MSPs | B | Amazon WorkMail exit kit (org inventory, scripts, in-account mail copy; ends 31 Mar 2027) | Watchlist | 64/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Compliance and regulation-driven products | B | Returning: GPC opt-out proof monitor (Minnesota Polaris order; OneTrust/Osano bundle checks; Tracking Witness $19) | Watchlist | 64/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Beauty, fitness and personal services | B | Studio lead follow-up on the Helios model (Mariana Tek, TeamUp, Walla; WhatsApp) | Watchlist | 61/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Marketing and advertising | A | Google tag to Tag Manager install audit for agencies (January 2027 upgrade) | Watchlist | 52/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | E-commerce and marketplace sellers | A | Merchant Center 30-day sale-window splitter (fold into 500px fixer) | Dropped | 47/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Automotive | A | AI inspection write-ups for repair shops (Tekmetric DVI Quick Capture model) | Dropped | 47/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Real estate and property management | A | Returning: Airbnb house-rules auditor (policy live 20 Nov; Airbnb editor flags on save) | Dropped | 44/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | HR, recruiting and freelancing | B | Skills-test hiring tool for Toggl Hire leavers | Dropped | 44/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Compliance and regulation-driven products | B | UK forest-risk due diligence for £1m+ SMEs (consultation; 2028) | Dropped | 42/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Beauty, fitness and personal services | A | PTminder exit kit (reported 31 Dec 2027 retirement) | Dropped | 33/100 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Productivity, templates and browser tools | A | Returning: Google Workspace agent-access audit and usage-tier forecast (1 Feb / 1 Apr 2027) | Killed | K5 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Developer tools and AI infrastructure | A | Firebase Extensions config exporter (shuts 31 Mar 2027; ext:migrate exists) | Killed | K5 | [brief](briefs/2026-12-01.md) |
+| 2026-12-01 | Security and IT for SMBs and MSPs | A | Power Platform unmanaged dev environment inventory (15 Dec suspension) | Killed | K5 | [brief](briefs/2026-12-01.md) |

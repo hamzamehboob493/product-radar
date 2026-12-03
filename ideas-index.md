@@ -547,3 +547,15 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-01 | Productivity, templates and browser tools | A | Returning: Google Workspace agent-access audit and usage-tier forecast (1 Feb / 1 Apr 2027) | Killed | K5 | [brief](briefs/2026-12-01.md) |
 | 2026-12-01 | Developer tools and AI infrastructure | A | Firebase Extensions config exporter (shuts 31 Mar 2027; ext:migrate exists) | Killed | K5 | [brief](briefs/2026-12-01.md) |
 | 2026-12-01 | Security and IT for SMBs and MSPs | A | Power Platform unmanaged dev environment inventory (15 Dec suspension) | Killed | K5 | [brief](briefs/2026-12-01.md) |
+| 2026-12-03 | Clinic and practice admin | A | CMS 2027 same-day E/M plus 0-day procedure cut: claims-CSV impact calculator (1 Jan 2027) | Watchlist | 64/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | Sales and revenue ops | A | HubSpot free-plan send relay via own SES/Resend (Free sends 2,000 to 300) | Watchlist | 63/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | Home services and construction | A | Returning: Verizon Connect Work exit converter (service ends 31 Dec; exports to 28 Feb; no API) | Watchlist | 61/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | E-commerce and marketplace sellers | A | Returning: UK delivered-price display (CMA investigations 18 Nov; three 0-review clones) | Watchlist | 58/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | HR, recruiting and freelancing | B | Candidate authenticity check for Workable/BambooHR (AI application flood) | Watchlist | 58/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | E-commerce and marketplace sellers | B | Stocky gap: supplier/PO import plus cycle counts for Shopify | Watchlist | 55/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | Nonprofits, associations and membership organisations | B | Raiser's Edge NXT database-view add-ons via SKY API (15 Sep 2027) | Watchlist | 55/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | Finance operations for small businesses | A | Pub 1220 to IRIS converter for own-TCC filers (FIRE retired 19 Nov) | Watchlist | 54/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | GCC and Arabic-first | B | Saudi consumer protection evidence log for Salla/Zid (law approved 10 Nov; gazette pending) | Watchlist | 54/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | Developer tools and AI infrastructure | A | Returning: Shopify expiring-token kit (Dev Dashboard alerts free; 403 from 1 Apr 2027) | Dropped | 49/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | E-commerce and marketplace sellers | B | Shopify delisted-app replacement (20 Nov wave; no named target) | Dropped | 43/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-03 | Compliance and regulation-driven products | A | Returning: EU Digital Fairness Act storefront scanner (proposal 11 Nov, no dates) | Dropped | 38/100 | [brief](briefs/2026-12-03.md) |

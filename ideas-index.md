@@ -559,3 +559,16 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-03 | Developer tools and AI infrastructure | A | Returning: Shopify expiring-token kit (Dev Dashboard alerts free; 403 from 1 Apr 2027) | Dropped | 49/100 | [brief](briefs/2026-12-03.md) |
 | 2026-12-03 | E-commerce and marketplace sellers | B | Shopify delisted-app replacement (20 Nov wave; no named target) | Dropped | 43/100 | [brief](briefs/2026-12-03.md) |
 | 2026-12-03 | Compliance and regulation-driven products | A | Returning: EU Digital Fairness Act storefront scanner (proposal 11 Nov, no dates) | Dropped | 38/100 | [brief](briefs/2026-12-03.md) |
+| 2026-12-05 | HR, recruiting and freelancing | A | Returning: Upwork proposal copilot, paste-in web app, human sends, Connects ledger (GigRadar $76k MRR verified; Upwork bots page warns on extensions) | Validate | 68/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Sales and revenue ops | A | Returning: HubSpot free-plan send relay (Mailpath, Transactional Email entered; all workflow-only) | Watchlist | 63/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Developer tools and AI infrastructure | B | Sage 50 REST API plus MCP server (Conductor model; Rutter/Codat gated, Apideck US in development) | Watchlist | 63/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Sales and revenue ops | B | Salesforce S2S impact scanner plus org-to-org sync (S2S retired Spring '27) | Watchlist | 58/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Design and creative professionals | A | Framer CMS scheduled sync for client-edited sites ($10 editor seat removed 28 Nov) | Watchlist | 56/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | GCC and Arabic-first | A | WhatsApp voice-note testimonials, Arabic and English (StoryProof model) | Watchlist | 53/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Developer tools and AI infrastructure | B | Zendesk help center theme v4 upgrader plus visual diff (1 Mar / 31 Jul 2027; Zendesk CLI and GUI tools) | Watchlist | 52/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Marketing and advertising | A | Returning: UK AI-search opt-out impact report (Search Console AI clicks 1 Dec; page-level control ~3 Mar 2027) | Watchlist | 52/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Data products and APIs | A | Replacement Instagram hashtag Actor on Apify (official 3.5 stars, 26K monthly users) | Watchlist | 51/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Security and IT for SMBs and MSPs | A | UK PSTN line register and test log for IT providers (orders by 31 Jan 2027) | Dropped | 48/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Marketing and advertising | A | Amazon Ads claim evidence log (policy rewrite 15 Nov, no effective date) | Dropped | 47/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | E-commerce and marketplace sellers | A | Returning merge: Shopify agency app-compliance checker (network declarations 8 Dec, delisting 1 Jan; free status in admin) | Dropped | 46/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-05 | Education and e-learning | A | WordPress membership migrator for RCP/MemberDash (users keep plans; importers exist) | Dropped | 35/100 | [brief](briefs/2026-12-05.md) |

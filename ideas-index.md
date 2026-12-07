@@ -572,3 +572,18 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-05 | Marketing and advertising | A | Amazon Ads claim evidence log (policy rewrite 15 Nov, no effective date) | Dropped | 47/100 | [brief](briefs/2026-12-05.md) |
 | 2026-12-05 | E-commerce and marketplace sellers | A | Returning merge: Shopify agency app-compliance checker (network declarations 8 Dec, delisting 1 Jan; free status in admin) | Dropped | 46/100 | [brief](briefs/2026-12-05.md) |
 | 2026-12-05 | Education and e-learning | A | WordPress membership migrator for RCP/MemberDash (users keep plans; importers exist) | Dropped | 35/100 | [brief](briefs/2026-12-05.md) |
+| 2026-12-07 | Legal, accounting and professional services | A | Xero bill dispute and hold register, bills only (1,300 votes; Xero 29 Oct: flag "not directly in the pipeline yet") | Watchlist | 60/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Developer tools and AI infrastructure | B | Self-hosted calendar API plus MCP server (EmailEngine model; Keeper.sh free under AGPL) | Watchlist | 60/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Design and creative professionals | B | Figma to native Power BI report via PBIR (LaDataViz model; Mokkup already exports, Claude skill claims it) | Watchlist | 58/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Home services and construction | B | Committed-cost add-on: Xero POs mapped to Xero Projects (624 votes; Projects API has no expense operations) | Watchlist | 56/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Finance operations for small businesses | B | Late-payment interest only for Xero (1,122 votes; EasyInterest listed 20 months, 2 reviews) | Watchlist | 54/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Security and IT for small businesses and MSPs | B | SmartSuite backup (Cloud Backup for Podio model; absent from ProBackup and Rewind) | Watchlist | 52/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Compliance and regulation-driven products | B | England waste-exemption limit checker and load log (6 Jan, 6 Apr, 6 Jul 2027) | Watchlist | 51/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Finance operations for small businesses | B | Xero multi-client credit allocation and payment run (BulkOps $39 covers 5 orgs) | Dropped | 49/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Finance operations for small businesses | A | QuickBooks Online bulk recurring-template editor (native per-item checkbox; sparse update unconfirmed) | Dropped | 47/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | HR, recruiting and freelancing | A | Washington noncompete notice and proof kit (HB 1155: 30 Jun and 1 Oct 2027) | Dropped | 40/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Developer tools and AI infrastructure | A | Stackify Retrace archive plus OpenTelemetry generator (EOL 31 Mar 2027) | Dropped | 40/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Nonprofits, associations and membership organisations | A | WildApricot bulk-invoice add-on (bulk print, email and void native since 9.17) | Dropped | 35/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | AI agents and automation for small businesses | B | Zapier per-Zap and per-client cost attribution (MCP calls billable 5 Jan 2027) | Dropped | 33/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Real estate and property management | A | NSW retail lease disclosure clock (assented 26 Nov, not commenced, form not gazetted) | Dropped | 32/100 | [brief](briefs/2026-12-07.md) |
+| 2026-12-07 | Security and IT for small businesses and MSPs | A | Multi-tenant OneDrive over-quota report (MC1567261, act by 29 Jan 2027) | Killed | K5 | [brief](briefs/2026-12-07.md) |

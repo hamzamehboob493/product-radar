@@ -587,3 +587,18 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-07 | AI agents and automation for small businesses | B | Zapier per-Zap and per-client cost attribution (MCP calls billable 5 Jan 2027) | Dropped | 33/100 | [brief](briefs/2026-12-07.md) |
 | 2026-12-07 | Real estate and property management | A | NSW retail lease disclosure clock (assented 26 Nov, not commenced, form not gazetted) | Dropped | 32/100 | [brief](briefs/2026-12-07.md) |
 | 2026-12-07 | Security and IT for small businesses and MSPs | A | Multi-tenant OneDrive over-quota report (MC1567261, act by 29 Jan 2027) | Killed | K5 | [brief](briefs/2026-12-07.md) |
+| 2026-12-09 | Logistics, supply chain and manufacturing | B | Returning merge: USPS adjustment guard, pre-label weight check plus adjustment ledger (20% Repricing Fee final, 17 Jan 2027; $19 checker launched 28 Nov) | Watchlist | 61/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Real estate and property management | A | Bond claim evidence pack for Victoria and Queensland landlords (evidence before claim since 13 Oct; QLD 14-day rule) | Watchlist | 61/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Developer tools and AI infrastructure | B | Reckon Accounts Desktop REST API plus MCP (Conductor model, $54k MRR; qbXML; share core with Sage 50) | Watchlist | 56/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Developer tools and AI infrastructure | A | Anything app rescue to Vercel plus Neon, keep Expo app alive (hosting off 4 Jan 2027; Replit free import) | Watchlist | 55/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Finance operations for small businesses | A | Scheduled aged customer statements for Xero practices (639 and 428 votes; Statey $10 already does it) | Watchlist | 53/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | GCC and Arabic-first | B | Returning: Saudi order-promise clock and evidence log for Salla/Zid (law details 29 Nov; 7 and 15-day rules already exist) | Watchlist | 52/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Education and e-learning | B | Timed exams and retake limits for Thinkific Grow (Exams Plus-only 2 Nov; Brillium $69/mo) | Watchlist | 51/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Design and creative professionals | B | AI embroidery digitizing for small shops (Stencil AI model; provisional, competitors not checked) | Dropped | 49/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Clinic and practice admin | A | NDIS price-change service-agreement consent tracker (1 Dec rise, 4 items) | Dropped | 49/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | E-commerce and marketplace sellers | A | Returning: Etsy CSV backup and move kit (terms narrowed 23 Nov; sellers grew to 5.8M) | Dropped | 48/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Sales and revenue ops | B | Parallel dialer for Zoho CRM (CallCloud $39k MRR already covers Pipedrive) | Dropped | 47/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Marketing and advertising | A | Google Business Profile booking-link watchdog (provider off-switch 7 Dec; GBP API gated) | Dropped | 44/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Hospitality, restaurants and events | B | Low-cost reservations for OpenTable Basic leavers ($149 plan removed 6 Dec) | Dropped | 44/100 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | Sales and revenue ops | A | HubSpot sunset-property scanner (44 properties deleted from API 30 Mar 2027) | Killed | K5 | [brief](briefs/2026-12-09.md) |
+| 2026-12-09 | GCC and Arabic-first | B | Saudi government-supplier claim clock tracker (procurement regulations 4 Dec; portal notifies) | Killed | K5 | [brief](briefs/2026-12-09.md) |

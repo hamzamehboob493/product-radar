@@ -626,3 +626,16 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-13 | Finance operations for small businesses | A | Sync for QuickBooks Free downgraders (integrations removed 6 Dec) | Killed | K4 | [brief](briefs/2026-12-13.md) |
 | 2026-12-13 | Logistics, supply chain and manufacturing | A | Returning: Amazon AWD aged-stock clock (2.5x rule unconfirmed on Amazon; earlier K5 holds) | Killed | K5 | [brief](briefs/2026-12-13.md) |
 | 2026-12-13 | Consumer hobby niches with paying users | A | Route-to-device GPX sender after AllTrails export paywall (7 Dec) | Killed | K5 | [brief](briefs/2026-12-13.md) |
+| 2026-12-15 | Compliance and regulation-driven products | B | Returning: GPC opt-out proof monitor (Minnesota AG 10 Dec: Polaris $150k settlement, 45-day answers; CMPAUDIT price still not public) | Validate | 65/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Compliance and regulation-driven products | B | Returning merge: companion-chatbot compliance SDK adds Oregon SB 1546 ($1,000 per violation, private suits; NY, WA, OR 1 Jan 2027) | Watchlist | 61/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | GCC and Arabic-first | B | Returning: Saudi consumer-law evidence kit for Salla/Zid (gazetted 27 Nov, in force 26 May 2027; Salla payouts unknown) | Watchlist | 56/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | HR, recruiting and freelancing | A | Peer recognition for Google Chat (Karma $6.1k MRR on Slack/Teams; HeyTaco and EngageWith free but stale on Chat) | Watchlist | 56/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Finance operations for small businesses | B | Returning: Xero claims app after Classic Expenses (cutoff ~11 Jan falls before a Track B launch) | Watchlist | 55/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Home services and construction | A | Returning variant: Jobber price-book margin watch (Fortune/HCP margin data; Pricebookr $49 already does it) | Dropped | 47/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Consumer hobby niches with paying users | B | Pet-sitter booking software for UK/AU (Scritches model; crowded, no trigger) | Dropped | 45/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | E-commerce and marketplace sellers | A | Returning: Shopify forced-uninstall rescue kit (uninstall 15 Jan 2027; no paying model) | Dropped | 44/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Marketing and advertising | A | Meta click-attribution change impact report (engage-through native in Ads Manager) | Dropped | 42/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | E-commerce and marketplace sellers | A | California SB 1167 e-bike listing label checker (1 Jan 2027) | Dropped | 40/100 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Real estate and property management | A | Returning: England landlord register pack for letting agents (free Landlord Studio tracker; no bulk registration) | Killed | K5 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Developer tools and AI infrastructure | A | Zendesk legacy AI and Sunshine Conversations migration checker (1 Feb 2027; Zendesk tooling) | Killed | K5 | [brief](briefs/2026-12-15.md) |
+| 2026-12-15 | Compliance and regulation-driven products | A | EU AI Act Art. 50(2) output-marking checker (free C2PA verifiers) | Killed | K5 | [brief](briefs/2026-12-15.md) |

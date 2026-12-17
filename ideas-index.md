@@ -639,3 +639,14 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-15 | Real estate and property management | A | Returning: England landlord register pack for letting agents (free Landlord Studio tracker; no bulk registration) | Killed | K5 | [brief](briefs/2026-12-15.md) |
 | 2026-12-15 | Developer tools and AI infrastructure | A | Zendesk legacy AI and Sunshine Conversations migration checker (1 Feb 2027; Zendesk tooling) | Killed | K5 | [brief](briefs/2026-12-15.md) |
 | 2026-12-15 | Compliance and regulation-driven products | A | EU AI Act Art. 50(2) output-marking checker (free C2PA verifiers) | Killed | K5 | [brief](briefs/2026-12-15.md) |
+| 2026-12-17 | Marketing and advertising | B | Returning merge: Meta Ads auto-setting guard adds promotions/Detected offers check (duplicates pull offers; account-wide switch only) | Validate | 65/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Compliance and regulation-driven products | B | EU product evidence file for small electronics brands (PLD live 9 Dec; battery Art. 11 18 Feb 2027; Euverify £39 to £69) | Watchlist | 62/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Legal, accounting and professional services | B | AI voicemail triage for small UK law firms (VoxNow model, $3.6k MRR at €90 per user) | Watchlist | 58/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Logistics, supply chain and manufacturing | A | Carrier-side broker record request desk, 49 CFR 371.3 (FMCSA proposal 9 Dec; waivers remain) | Watchlist | 52/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Real estate and property management | A | STR guest-contact template scanner (Airbnb ban from 20 Nov; Airbnb free checker covers listing text) | Watchlist | 50/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Security and IT for small businesses and MSPs | B | Returning: Entra SMS/voice MFA multi-tenant sweep (free scripts; 1 Feb 2027 cliff; fold into Cyber Essentials pack) | Dropped | 46/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Content creation and the creator economy | A | Libsyn leaver feed-move checker (Acast deal 1 Dec; no forced date) | Dropped | 33/100 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | E-commerce and marketplace sellers | B | Low-cost fraud screen for small Shopify stores (Blockify free plan; Chargeflow $0.10 per scan) | Killed | K5 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | HR, recruiting and freelancing | A | UK equality (pay gap plus menopause) action plan builder (gov menu and filing free) | Killed | K5 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Real estate and property management | A | Returning: NYC altered rental-photo disclosure kit (DCWP proposal 9 Dec; PropMedia free) | Killed | K5 | [brief](briefs/2026-12-17.md) |
+| 2026-12-17 | Design and creative professionals | A | Photo to laser-engrave file (Stencil AI model; free converters) | Killed | K5 | [brief](briefs/2026-12-17.md) |

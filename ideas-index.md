@@ -714,3 +714,15 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-27 | AI agents and automation for small businesses | A | Vertical OpenClaw skill packs (ecosystem revenue falling) | Dropped | 37/100 | [brief](briefs/2026-12-27.md) |
 | 2026-12-27 | Entertainment, media and communities | A | Facebook group admin tool (GroupFilter model; group API removed 2024) | Dropped | 36/100 | [brief](briefs/2026-12-27.md) |
 | 2026-12-27 | Finance operations for small businesses | B | English KSeF invoicing for Polish micro businesses (free official app) | Killed | K5 | [brief](briefs/2026-12-27.md) |
+| 2026-12-29 | Finance operations for small businesses | B | Returning: QuickBooks Online remittance-to-payment matcher (RemitClear Xero model, 5.0 stars, 2027 noteworthy; QBO told a 77-invoice user "isn't available") | Validate | 66/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Product marketing and SaaS growth | A | Install-source and Sidekick visibility tracker for Shopify app developers (install drops since Oct/Nov; install_source "on our radar"; Mantle gone) | Watchlist | 64/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Nonprofits, associations and membership organisations | A | Returning variant: UK subscription-rules pack for MemberPress (vendor doc: nothing set up out of the box; rules from 1 Jan 2027) | Watchlist | 62/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Home services and construction | A | Illinois arrival-call and proof log for Jobber/HCP (PA 104-0656, call or voicemail for windows over 2 hours, 1 Jan 2027) | Watchlist | 60/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Compliance and regulation-driven products | B | Returning: UK subscription notice engine for Stripe Billing/Paddle/Chargebee (Shopify clones at 0 reviews; MemberPress variant sharper) | Watchlist | 56/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Home services and construction | A | EPA 608 HVAC exam prep (Tree Nerd model; 15+ apps) | Dropped | 49/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Logistics, supply chain and manufacturing | B | EU Machinery Regulation digital instructions portal (20 Jan 2027; digital optional) | Dropped | 48/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Compliance and regulation-driven products | B | UK DSAR intake and deadline desk (ICO AI-drafted DSAR guidance) | Dropped | 42/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Marketing and advertising | A | X API link-cost guard for schedulers ($0.20 vs $0.015 per post; April change) | Dropped | 42/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Real estate and property management | B | Online letter posting for AU/NZ landlords and practices (Send Letters Online UK model; postage margin) | Dropped | 42/100 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Entertainment, media and communities | A | Paid WhatsApp group access (Hopmembers model; official Groups API caps at 8) | Killed | K3 | [brief](briefs/2026-12-29.md) |
+| 2026-12-29 | Hospitality, restaurants and events | B | Online food-handler training (state ANAB accreditation) | Killed | K3 | [brief](briefs/2026-12-29.md) |

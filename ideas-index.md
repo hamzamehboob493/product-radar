@@ -742,3 +742,21 @@ Rows marked "Rejected" (runs 1 to 3) used an older, too-strict method; the re-sc
 | 2026-12-31 | Security and IT for small businesses and MSPs | A | MSP-exit admin-access handover kit (one post; free checklists) | Dropped | 38/100 | [brief](briefs/2026-12-31.md) |
 | 2026-12-31 | Security and IT for small businesses and MSPs | B | M365 to Workspace migration after Workspace Migrate drops Microsoft sources (30 Jan 2027) | Killed | K5 | [brief](briefs/2026-12-31.md) |
 | 2026-12-31 | E-commerce and marketplace sellers | B | GCC cash-on-delivery winning-product research (Dropkiller model) | Killed | K2 | [brief](briefs/2026-12-31.md) |
+| 2027-01-01 | Security and IT, MSPs | B | Returning: MSP Copilot credit rebill and cap guard (CSP pack margin removed and prepaid ended 1 Jan; PAYG default Q1; Gradient overlap unchecked) | Watchlist | 64/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | HR, recruiting and freelancing | A | Returning: California SB 464 job-title to SOC mapper (CRD preliminary table out, full resources Feb, due 12 May; score held) | Watchlist | 64/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Real estate | B | LAFRA service-charge pack for small English blocks (1 Apr and 1 Nov 2027 stages; free gov.uk blank forms) | Watchlist | 62/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | HR, recruiting and freelancing | B | Returning: hiring-tool register and notice log (X.AI dropped Colorado suit 18 Dec; pause ends ~14 Apr) | Watchlist | 62/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Automotive | A | California repair-shop storage and contact-attempt log, absorbs SB 988 glass kit (BAR rules 1 Jan 2027) | Watchlist | 62/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Home services and construction | B | Subcontractor wage-evidence collector for GCs (Connecticut PA 26-12 from 1 Jan 2027; MN 15-day records rule) | Watchlist | 61/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Compliance | A | California AB 1043 age-signal backfill and evidence log (existing users 1 Jul 2027; free SDKs make the request) | Watchlist | 61/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Education | B | Returning: bulk course-document accessibility, ADA Title II 26 Apr 2027 (Ally licensed centrally) | Watchlist | 59/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Compliance | A | AU Children's Online Privacy Code readiness kit (commences 10 Dec 2027; about 1,600 entities) | Watchlist | 57/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Marketing and advertising | A | Returning merge: Google Ads change monitor (Gemini budget changes, personal accounts only; score held) | Watchlist | 57/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | E-commerce | A | Returning: Google Shopping 500px image fixer (Merchant Center auto-upscales from 14 Jan; down from Validate 66) | Watchlist | 57/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Real estate | A | Awaab's Law hazard clock for English letting agents (PRS consultation closed 18 Dec; no date) | Watchlist | 54/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | E-commerce | B | Etsy sync for Shopify Marketplace Connect leavers (cutoff 27/29 Jan; QuickSync and DPL 4.9 stars) | Watchlist | 52/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Developer tools | B | Returning: Pipedream Workflows rescue to n8n (offline since 4 Dec, export to 30 Apr; down from Validate 67) | Watchlist | 51/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Marketing and advertising | A | Smart campaign to Performance Max helper (no forced date) | Dropped | 46/100 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Developer tools | A | Google Play policy preflight for agencies (free GPC preflight, Google Checks) | Killed | K5 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | HR, recruiting and freelancing | A | Tennessee lawful-employment document locker (E-Verify free) | Killed | K5 | [brief](briefs/2027-01-01.md) |
+| 2027-01-01 | Finance operations | A | Xero customer days-to-pay report (Xero shipped it 10 Dec) | Killed | K5 | [brief](briefs/2027-01-01.md) |
